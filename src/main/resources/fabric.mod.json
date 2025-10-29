@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "dpstuffmod",
+	"version": "${version}",
+	"name": "dpstuffmod",
+	"description": "Dr. Printer's Stuff Mod. I add bullshit to the game.",
+	"authors": [
+		"Dr. Printer P.H.D."
+	],
+	"contact": {
+		"homepage": "https://linktr.ee/therealdrprinter",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dpstuffmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "com.drprinter.dpstuffmod.DPStuffMod"
+		],
+		"fabric-datagen": [
+          "com.drprinter.dpstuffmod.DPStuffModDataGenerator"
+		],
+      "client": [
+        "com.drprinter.dpstuffmod.DPStuffModClient"
+      ]
+	},
+	"mixins": [
+		"dpstuffmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
